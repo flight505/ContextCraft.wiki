@@ -76,9 +76,9 @@ Additional resources for getting the most out of ContextCraft:
 - [Community Showcase](./Community-Showcase)
 - [Integrations](./Integrations)
 - [Vibecoding with Rubrics](./Vibecoding-with-Rubrics)
-
+- [Code Context in LLM Rubric Generation](./Code-Context-in-LLM-Rubric-Generation)
 ---
 
 **Wiki Maintenance**
 
-This wiki is maintained by the ContextCraft team and community contributors. Found something missing or incorrect? Please submit a pull request or open an issue in the main repository.
+This wiki is maintained by Jesper and the community contributors. Found something missing or incorrect? Please submit a pull request or open an issue in the main repository.
