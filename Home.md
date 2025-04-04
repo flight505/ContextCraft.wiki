@@ -48,6 +48,7 @@ Take your ContextCraft skills to the next level:
 - [Keyboard Shortcuts](./Keyboard-Shortcuts)
 - [Configuration Options](./Configuration-Options)
 - [Integration with IDEs](./IDE-Integration)
+- [Testing Guide](./Testing)
 
 ## Troubleshooting and Support
 
